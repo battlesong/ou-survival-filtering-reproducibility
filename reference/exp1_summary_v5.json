@@ -1,0 +1,9 @@
+{
+  "vol_bmu_err": 1.7778717009697687e-07,
+  "super_ce_single_mid": 0.5019153567639199,
+  "super_ce_opt3": 0.003831079498064393,
+  "sub_ce_single_mid": 0.5,
+  "sub_ce_opt3": 1.0,
+  "sub_ce_q_low_opt3": 1.0,
+  "sub_ce_q_sec": 1.0
+}

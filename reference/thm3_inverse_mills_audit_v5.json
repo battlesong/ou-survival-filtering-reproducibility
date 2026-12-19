@@ -1,0 +1,20 @@
+{
+  "n_steps_checked": 129145,
+  "n_violations_strict_M680": 2814,
+  "n_violations_beyond_1e4_M680": 2,
+  "min_margin_M680": -0.00011738963916796408,
+  "median_margin_all": 0.009311374914351349,
+  "median_margin_alert": 0.07675104556977319,
+  "mean_kf_gap_alert": 0.18430449243269892,
+  "mean_mills_lb_alert": 0.10595874306708128,
+  "mean_ratio_gap_to_lb_alert": 1.7393986291062158,
+  "n_worst_paths_checked": 42,
+  "thm2_max_var_ratio_M680": 1.000101015234495,
+  "thm2_max_var_ratio_M1360": 1.0000325547289437,
+  "thm2_excess_above_1_M680": 0.00010101523449490557,
+  "thm2_excess_above_1_M1360": 3.255472894370115e-05,
+  "thm3_min_margin_M680": -0.00011738963916796408,
+  "thm3_min_margin_M1360": -4.317025710243172e-05,
+  "thm3_n_below_minus1e4_M680": 2,
+  "thm3_n_below_minus1e4_M1360": 0
+}

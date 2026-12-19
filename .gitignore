@@ -1,0 +1,25 @@
+# Python byte-compiled and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Generated reproduction directories
+printed/
+verification/
+rerun/
+output/
+results/
+
+# OS and editor metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

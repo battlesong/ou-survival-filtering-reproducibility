@@ -1,0 +1,128 @@
+{
+  "n_cohorts": 24,
+  "total_alive_steps": 793529,
+  "total_ambiguous_intervals": 1,
+  "max_ambiguous_fraction": 6.102770657878677e-05,
+  "cohorts": [
+    {
+      "cohort": "b=mu=0 (Exact Kernel)",
+      "alive_steps": 22318,
+      "ambiguous_intervals": 0
+    },
+    {
+      "cohort": "Main (b=1.15, kd=0.20)",
+      "alive_steps": 129145,
+      "ambiguous_intervals": 0
+    },
+    {
+      "cohort": "QuadAudit Sub-eq (b=-0.50, kd=1.00)",
+      "alive_steps": 518,
+      "ambiguous_intervals": 0
+    },
+    {
+      "cohort": "KernelAblation: Coarse (b=1.15, kd=1.00)",
+      "alive_steps": 19375,
+      "ambiguous_intervals": 0
+    },
+    {
+      "cohort": "KernelAblation: Coarse (b=1.15, kd=2.00)",
+      "alive_steps": 15133,
+      "ambiguous_intervals": 0
+    },
+    {
+      "cohort": "KernelAblation: Sub-eq (b=-0.50, kd=0.50)",
+      "alive_steps": 6283,
+      "ambiguous_intervals": 0
+    },
+    {
+      "cohort": "KernelAblation: Sub-eq (b=-0.50, kd=1.00)",
+      "alive_steps": 4114,
+      "ambiguous_intervals": 0
+    },
+    {
+      "cohort": "VarStep (Delta in {0.15, 0.35})",
+      "alive_steps": 12992,
+      "ambiguous_intervals": 0
+    },
+    {
+      "cohort": "DeltaAblation (delta=0.10, K=100)",
+      "alive_steps": 151767,
+      "ambiguous_intervals": 0
+    },
+    {
+      "cohort": "DeltaAblation (delta=0.25, K=40)",
+      "alive_steps": 60693,
+      "ambiguous_intervals": 0
+    },
+    {
+      "cohort": "DeltaAblation (delta=0.50, K=20)",
+      "alive_steps": 29505,
+      "ambiguous_intervals": 0
+    },
+    {
+      "cohort": "Sweep: Coarse kd=0.50",
+      "alive_steps": 27319,
+      "ambiguous_intervals": 0
+    },
+    {
+      "cohort": "Sweep: Coarse kd=1.00",
+      "alive_steps": 19375,
+      "ambiguous_intervals": 0
+    },
+    {
+      "cohort": "Sweep: Coarse kd=1.50",
+      "alive_steps": 16386,
+      "ambiguous_intervals": 1
+    },
+    {
+      "cohort": "Sweep: Coarse kd=2.00",
+      "alive_steps": 15133,
+      "ambiguous_intervals": 0
+    },
+    {
+      "cohort": "Sweep: Slow kappa=0.20 (D=0.5)",
+      "alive_steps": 32395,
+      "ambiguous_intervals": 0
+    },
+    {
+      "cohort": "Sweep: Fast kappa=2.00 (D=0.5)",
+      "alive_steps": 48942,
+      "ambiguous_intervals": 0
+    },
+    {
+      "cohort": "Sweep: Sub-eq b=-0.50 (kd=0.20)",
+      "alive_steps": 10517,
+      "ambiguous_intervals": 0
+    },
+    {
+      "cohort": "Sweep: Sub-eq b=-0.50 (kd=0.50)",
+      "alive_steps": 6283,
+      "ambiguous_intervals": 0
+    },
+    {
+      "cohort": "Sweep: Sub-eq b=-0.50 (kd=1.00)",
+      "alive_steps": 4114,
+      "ambiguous_intervals": 0
+    },
+    {
+      "cohort": "Sweep: Sub-eq b=-0.80 (kd=0.50)",
+      "alive_steps": 4909,
+      "ambiguous_intervals": 0
+    },
+    {
+      "cohort": "Sweep: High SNR r=0.12 (D=0.25)",
+      "alive_steps": 60809,
+      "ambiguous_intervals": 0
+    },
+    {
+      "cohort": "Sweep: Low SNR r=0.80 (D=0.25)",
+      "alive_steps": 61964,
+      "ambiguous_intervals": 0
+    },
+    {
+      "cohort": "Sweep: High SNR r=0.12 (D=0.625)",
+      "alive_steps": 33540,
+      "ambiguous_intervals": 0
+    }
+  ]
+}
